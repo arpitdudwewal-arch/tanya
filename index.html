@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hi Tanya 🌸</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #d4fc79, #96e6a1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .card {
+        background: white;
+        width: 480px;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    h1 {
+        color: #2e7d32;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #444;
+    }
+
+    button {
+        margin: 10px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        font-size: 15px;
+        cursor: pointer;
+        background: #2e7d32;
+        color: white;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+
+    #response {
+        margin-top: 20px;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hi Tanya 🌸</h1>
+
+    <p>
+        I know we don’t really know each other yet.
+    </p>
+
+    <p>
+        And maybe I rushed when I said I liked you —
+        but honestly, I just felt something genuine.
+    </p>
+
+    <p>
+        Instead of making it big or dramatic…
+        I just want to ask something simple this Valentine’s.
+    </p>
+
+    <h3>Can we start by getting to know each other better? ☕</h3>
+
+    <button onclick="respond()">I’m open to that 😊</button>
+
+    <div id="response"></div>
+</div>
+
+<script>
+function respond() {
+    const div = document.getElementById("response");
+    div.style.display = "block";
+    div.innerHTML = `
+        <p>That makes me really happy 😊</p>
+        <p>Maybe that Kolkata tea plan still has a future ☕✨</p>
+    `;
+}
+</script>
+
+</body>
+</html>
