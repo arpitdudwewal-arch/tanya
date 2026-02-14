@@ -2,95 +2,122 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Hi Tanya 🌸</title>
+<title>From One School Kid to Another 🌸</title>
+
 <style>
-    body {
-        margin: 0;
-        padding: 0;
-        font-family: 'Segoe UI', sans-serif;
-        background: linear-gradient(135deg, #d4fc79, #96e6a1);
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
-    }
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffd3e0, #c2f0fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
 
-    .card {
-        background: white;
-        width: 480px;
-        padding: 40px;
-        border-radius: 20px;
-        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
-        text-align: center;
-    }
+.card {
+    background: white;
+    width: 500px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out;
+}
 
-    h1 {
-        color: #2e7d32;
-    }
+h1 {
+    color: #ff4d88;
+}
 
-    p {
-        font-size: 16px;
-        line-height: 1.6;
-        color: #444;
-    }
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+}
 
-    button {
-        margin: 10px;
-        padding: 12px 25px;
-        border: none;
-        border-radius: 25px;
-        font-size: 15px;
-        cursor: pointer;
-        background: #2e7d32;
-        color: white;
-        transition: 0.3s;
-    }
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    background: #ff4d88;
+    color: white;
+    transition: 0.3s;
+}
 
-    button:hover {
-        transform: scale(1.05);
-    }
+button:hover {
+    transform: scale(1.08);
+    background: #ff1f6b;
+}
 
-    #response {
-        margin-top: 20px;
-        display: none;
-    }
+#response {
+    margin-top: 20px;
+    display: none;
+    animation: fadeIn 1s ease-in-out;
+}
+
+#response img {
+    width: 200px;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 </style>
 </head>
 
 <body>
 
 <div class="card">
-    <h1>Hi Tanya 🌸</h1>
 
-    <p>
-        I know we don’t really know each other yet.
-    </p>
+<h1>Hi Tanya 🌸</h1>
 
-    <p>
-        And maybe I rushed when I said I liked you —
-        but honestly, I just felt something genuine.
-    </p>
+<p>
+It’s kind of funny that we went to the same school,
+but never really got the chance to know each other properly.
+</p>
 
-    <p>
-        Instead of making it big or dramatic…
-        I just want to ask something simple this Valentine’s.
-    </p>
+<p>
+Maybe we were just background characters
+in each other’s story back then 😄
+</p>
 
-    <h3>Can we start by getting to know each other better? ☕</h3>
+<p>
+I know we don’t know each other much right now…
+but I’d genuinely like to change that.
+</p>
 
-    <button onclick="respond()">I’m open to that 😊</button>
+<p>
+No pressure. No big dramatic lines.
+Just two people from the same school,
+starting with a simple conversation ☕
+</p>
 
-    <div id="response"></div>
+<h3>
+So this Valentine’s…  
+can we start something small and sweet?
+</h3>
+
+<button onclick="showResponse()">Okay, let’s try 😊</button>
+
+<div id="response">
+    <h3>That just made me smile like a school kid again 😄✨</h3>
+    <p>Maybe that Kolkata tea plan deserves a chapter soon ☕💛</p>
+    <img src="https://media.giphy.com/media/5GoVLqeAOo6PK/giphy.gif" alt="happy gif">
+</div>
+
 </div>
 
 <script>
-function respond() {
-    const div = document.getElementById("response");
-    div.style.display = "block";
-    div.innerHTML = `
-        <p>That makes me really happy 😊</p>
-        <p>Maybe that Kolkata tea plan still has a future ☕✨</p>
-    `;
+function showResponse() {
+    document.getElementById("response").style.display = "block";
+    console.log("Tanya clicked: Okay, let's try 😊");
 }
 </script>
 
